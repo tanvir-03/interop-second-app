@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BusinessLogicWrapper/BusinessLogicWrapper.vcxproj" />
+  <Project Path="DiscountCalculator/DiscountCalculator.vcxproj" />
+  <Project Path="ProductManagerUI/ProductManagerUI.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
